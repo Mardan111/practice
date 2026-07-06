@@ -1,0 +1,2 @@
+# practice
+for zorin os
